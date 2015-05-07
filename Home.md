@@ -9,7 +9,7 @@ Wordpress config files found in /.tools/
 * Ensure development server configured to http://localhost/monish for interoperability with WP install  
 
 ## Configuring CakePHP
-cakephp config files found in /dashboard/.tools/
+cakephp config files found in /dash/.tools/
 
 * Database user root, pw root
 * Create and import database monish_cake_db.sql
