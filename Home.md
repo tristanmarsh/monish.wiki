@@ -9,7 +9,7 @@ Wordpress config files found in /.tools/
 * Ensure development server configured to http://localhost/monish for interoperability with WP install  
 
 ### Theme X Registration
-Theme.co have employed some pretty clever anti-piracy measures to ensure X is only used once per website. Our product key is currently configured to only work under the *localhost* domain with the following API key: dc091de863fb9f7b58ebc3fe971aa6
+Theme.co have employed some pretty clever anti-piracy measures to ensure X is only used once per website. Our product key is currently configured to only work under the *localhost* domain with the following API key: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 We should all be able to develop with it if you're running your web dev env under localhost. A new API key will be needed when we deploy the website to enable updates.
 
 
