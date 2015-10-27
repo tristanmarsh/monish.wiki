@@ -29,4 +29,5 @@ Located at /dash/src/properties/index.ctp
 
     <?php echo "/monish/dash/img/" . $directory . ") center center"; ?>;background-size:cover'; >
 
-'monish/dash' must match the URL of the application install. E.g. 'http://monash-ish.com.au/dash'
+'/monish/dash/' must match the location of the system installation relative to the domain.
+E.g. If installed at http://monash-ish.com.au/dash/' it would be '/dash/'
