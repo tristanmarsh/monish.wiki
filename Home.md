@@ -21,3 +21,12 @@ cakephp config files found in /dash/.tools/
 
 ## Deployment
 Remember, the .tools folders must never be deployed. Doing so would allow for people to just download our database, with all of it's unencrypted data, use hash tables to crack passwords and very quickly gain access to the system. Don't be a sucker.
+
+# Properties Index
+URL base must be modified to match server. This is due to us not knowing how to output the base URL in CakePHP 3.
+
+Located at /dash/src/properties/index.ctp
+
+    <?php echo "/monish/dash/img/" . $directory . ") center center"; ?>;background-size:cover'; >
+
+'monish/dash' must match the URL of the application install. E.g. 'http://monash-ish.com.au/dash'
